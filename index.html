@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kishore Maker Bot - Host Telegram Bots & Earn Free Cash</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Define custom Tailwind configuration */
+        :root {
+            --color-deep-navy: #0D1936;
+            --color-card-blue: #16274E;
+            --color-accent-blue: #38bdf8; /* Sky Blue */
+            --color-accent-orange: #F97316; /* Vibrant Orange */
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-deep-navy);
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        .card-bg {
+            background-color: var(--color-card-blue);
+        }
+
+        /* --- Custom Swiping Animation --- */
+        @keyframes swipe-scroll {
+            0% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .animated-section-bg {
+            background: linear-gradient(90deg, var(--color-deep-navy), #0A142B, var(--color-deep-navy));
+            background-size: 200% 100%;
+            animation: swipe-scroll 5s linear infinite alternate; 
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--color-accent-blue);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navbar (Simple) -->
+    <header class="p-4 flex justify-center sticky top-0 z-10 bg-deep-navy shadow-lg" style="background-color: var(--color-deep-navy);">
+        <h1 class="text-xl font-bold tracking-wide">
+            Kishore <span class="text-white">Maker Bot</span>
+        </h1>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- 1. HERO SECTION -->
+        <section id="hero-section" class="text-center py-16 sm:py-24 space-y-8">
+            <h2 class="text-5xl sm:text-7xl font-extrabold tracking-tighter leading-tight">
+                Welcome to 
+                <span style="color: var(--color-accent-orange);" class="block mt-2">Kishore Maker Bot</span>
+            </h2>
+            <p class="text-xl sm:text-2xl text-gray-300 max-w-2xl mx-auto">
+                Your trusted and most loved platform for hosting Telegram bots and <b style="color: var(--color-accent-blue);">free cash earning!</b>
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+                <button onclick="showModal('discoverModal')" class="bg-gray-700 hover:bg-gray-600 text-white font-semibold py-3 px-8 rounded-xl transition duration-300 shadow-lg active:scale-95 text-lg">
+                    DISCOVER MORE
+                </button>
+                <button onclick="showModal('aboutModal')" style="background-color: var(--color-accent-orange);" class="hover:bg-orange-600 text-white font-semibold py-3 px-8 rounded-xl transition duration-300 shadow-lg active:scale-95 text-lg">
+                    ABOUT US
+                </button>
+                <a href="#features-section" class="block w-full sm:w-auto">
+                    <button style="background-color: var(--color-accent-blue);" class="w-full hover:bg-sky-500 text-white font-semibold py-3 px-8 rounded-xl transition duration-300 shadow-lg active:scale-95 text-lg">
+                        OUR SERVICES
+                    </button>
+                </a>
+            </div>
+        </section>
+        
+        <hr class="border-t border-gray-700 my-8">
+
+        <!-- 2. FEATURES SECTION -->
+        <section id="features-section" class="py-12 sm:py-20 animated-section-bg -mx-4 sm:mx-0 px-4 sm:px-0">
+            <div class="container mx-auto">
+                <h3 class="text-4xl font-extrabold text-center mb-12">Our Features</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <div class="card-bg p-6 sm:p-8 rounded-3xl shadow-2xl transition duration-500 hover:shadow-cyan-500/50 hover:scale-[1.02] transform space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center p-3" style="background-color: var(--color-accent-orange); box-shadow: 0 0 20px rgba(249, 115, 22, 0.5);">
+                             <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-center">Free Cash Earning</h4>
+                        <p class="text-gray-400 text-center">
+                            A fun and rewarding experience for users. Easily earn money by completing simple actions.
+                        </p>
+                    </div>
+                    <div class="card-bg p-6 sm:p-8 rounded-3xl shadow-2xl transition duration-500 hover:shadow-orange-500/50 hover:scale-[1.02] transform space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center p-3" style="background-color: var(--color-accent-blue); box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);">
+                             <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5C17.2467 21.5 21.5 17.2467 21.5 12C21.5 6.75329 17.2467 2.5 12 2.5C6.75329 2.5 2.5 6.75329 2.5 12C2.5 17.2467 6.75329 21.5 12 21.5Z"/><path d="M17.5 11.75V15.75"/><path d="M6.5 11.75V15.75"/><path d="M8.5 8.75L15.5 8.75"/><path d="M12 17.5C13.6569 17.5 15 16.1569 15 14.5C15 12.8431 13.6569 11.5 12 11.5C10.3431 11.5 9 12.8431 9 14.5C9 16.1569 10.3431 17.5 12 17.5Z"/></svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-center">Reliable Bot Hosting</h4>
+                        <p class="text-gray-400 text-center">
+                            Host your bots securely and smartly. We provide the infrastructure you need to succeed without downtime.
+                        </p>
+                    </div>
+                    <div class="card-bg p-6 sm:p-8 rounded-3xl shadow-2xl transition duration-500 hover:shadow-cyan-500/50 hover:scale-[1.02] transform space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center p-3" style="background-color: var(--color-accent-orange); box-shadow: 0 0 20px rgba(249, 115, 22, 0.5);">
+                             <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-center">Fully Encrypted</h4>
+                        <p class="text-gray-400 text-center">
+                            Your data is **fully protected** for complete peace of mind. Security is our top priority.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row justify-center gap-6 mt-16 max-w-xl mx-auto">
+                     <a href="https://t.me/Verified_Earning_Botss" target="_blank" class="w-full sm:w-auto">
+                        <button style="background-color: var(--color-accent-orange);" class="w-full text-white font-extrabold py-4 px-10 rounded-xl transition duration-300 shadow-xl shadow-orange-500/30 hover:shadow-orange-500/50 hover:bg-orange-600 active:scale-[0.98] text-xl">
+                            🔥 Earn Free Cash
+                        </button>
+                     </a>
+                     <a href="https://t.me/Kishore_Makerbot" target="_blank" class="w-full sm:w-auto">
+                        <button style="background-color: var(--color-accent-blue);" class="w-full text-white font-extrabold py-4 px-10 rounded-xl transition duration-300 shadow-xl shadow-cyan-500/30 hover:shadow-cyan-500/50 hover:bg-sky-500 active:scale-[0.98] text-xl">
+                            🤖 Try Maker Bot
+                        </button>
+                     </a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-t border-gray-700 my-8">
+
+        <!-- 3. CONTACT SECTION -->
+        <section id="contact-section" class="py-12 sm:py-20 flex justify-center">
+            <div class="card-bg p-8 rounded-3xl shadow-2xl max-w-lg w-full text-center space-y-6">
+                <h3 class="text-4xl font-extrabold mb-4">Contact Us</h3>
+                <div class="w-20 h-20 mx-auto flex items-center justify-center p-3 mb-4">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="w-full h-full text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.08 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <p class="text-gray-300 text-lg">
+                    For inquiries, collaborations, or support, reach out on Telegram <b style="color: var(--color-accent-blue);">@kishore7181</b>
+                </p>
+                
+                <a href="https://t.me/kishore7181" target="_blank" class="block w-full">
+                    <button style="background-color: var(--color-accent-blue);" class="w-full sm:w-3/4 mx-auto text-white font-extrabold py-3.5 px-8 rounded-xl transition duration-300 shadow-lg hover:bg-sky-500 active:scale-95 text-lg mt-4">
+                        MESSAGE US
+                    </button>
+                </a>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="text-center py-6 bg-deep-navy border-t border-gray-800" style="background-color: #081126;">
+        <p class="text-gray-500 text-sm">
+            &copy; 2025 Designed By Kishore. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Modals & JS -->
+    <div id="discoverModal" class="fixed inset-0 bg-black bg-opacity-70 z-50 hidden flex items-center justify-center p-4" onclick="hideModal('discoverModal')">
+        <div class="card-bg p-8 rounded-3xl max-w-md w-full shadow-2xl space-y-4" onclick="event.stopPropagation()">
+            <h4 class="text-3xl font-bold" style="color: var(--color-accent-blue);">Discover More</h4>
+            <p class="text-gray-300">
+                Kishore Maker Bot is built on the core values of accessibility, security, and rewarding user experience.
+            </p>
+            <ul class="list-disc list-inside text-left text-gray-400 pl-4 space-y-2">
+                <li><b class="text-white">Instant Setup:</b> Get your Telegram bot hosted in minutes.</li>
+                <li><b class="text-white">Real Rewards:</b> Participate in engaging tasks to earn cash.</li>
+                <li><b class="text-white">24/7 Monitoring:</b> Our hosting service guarantees high uptime.</li>
+                <li><b class="text-white">Privacy First:</b> Utilizing our Fully Encrypted services.</li>
+            </ul>
+            <button onclick="hideModal('discoverModal')" style="background-color: var(--color-accent-orange);" class="mt-4 text-white font-semibold py-2 px-6 rounded-xl transition duration-300 hover:bg-orange-600 active:scale-95">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <div id="aboutModal" class="fixed inset-0 bg-black bg-opacity-70 z-50 hidden flex items-center justify-center p-4" onclick="hideModal('aboutModal')">
+        <div class="card-bg p-8 rounded-3xl max-w-md w-full shadow-2xl space-y-4" onclick="event.stopPropagation()">
+            <h4 class="text-3xl font-bold" style="color: var(--color-accent-orange);">About Us</h4>
+            <p class="text-gray-300">
+                Kishore Maker Bot was founded with the mission to democratize bot hosting and introduce a reliable, fun method for free cash earning. We strive to be the most trusted and secure platform in the Telegram ecosystem.
+            </p>
+            <p class="text-gray-400">
+                Managed and designed by Kishore to serve a global community.
+            </p>
+            <button onclick="hideModal('aboutModal')" style="background-color: var(--color-accent-blue);" class="mt-4 text-white font-semibold py-2 px-6 rounded-xl transition duration-300 hover:bg-sky-500 active:scale-95">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function showModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+        function hideModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
